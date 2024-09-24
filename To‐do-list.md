@@ -1,3 +1,3 @@
 - [x] Initiate
-- [] Close
+- [ ] Close
 - [x] Chumma
